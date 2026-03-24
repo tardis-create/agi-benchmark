@@ -43,10 +43,36 @@ pip install -e .
 
 ## Quick Start
 
-1. Download competition data from Kaggle
-2. Place in `data/` directory
-3. Run baseline model: `python scripts/run_baseline.py`
-4. Generate submission: `python scripts/generate_submission.py`
+```bash
+# 1. Set up environment
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
+# 2. Download competition data (requires Kaggle API authentication)
+python scripts/download_data.py
+# Or manually download from https://www.kaggle.com/competitions/kaggle-measuring-agi/data
+
+# 3. Train baseline model
+python src/baseline.py --data-dir data --output models/baseline.pkl
+
+# 4. Generate submission
+python scripts/generate_submission.py --model models/baseline.pkl --output submissions/submission.csv
+
+# 5. Submit to Kaggle (optional)
+python scripts/generate_submission.py --model models/baseline.pkl --submit --message "Baseline submission"
+```
+
+## Testing
+
+For testing without downloading actual competition data:
+
+```bash
+# Generate sample data
+python scripts/create_sample_data.py
+
+# Use sample data in data/sample/
+```
 
 ## Development Workflow
 
