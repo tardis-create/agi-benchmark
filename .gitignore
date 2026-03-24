@@ -1,9 +1,10 @@
 # Data directory - competition datasets
-data/
-*.csv
-*.zip
-*.json
-*.parquet
+data/*
+!data/.gitkeep
+!data/sample/
+
+# Allow sample data
+!data/sample/*.csv
 
 # Python
 __pycache__/
@@ -19,7 +20,9 @@ build/
 
 # Jupyter
 .ipynb_checkpoints/
-*.ipynb
+
+# Allow notebooks in notebooks/ directory
+!notebooks/*.ipynb
 
 # IDEs
 .vscode/

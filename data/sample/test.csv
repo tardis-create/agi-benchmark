@@ -1,0 +1,11 @@
+id,task_type,input_text
+0,learning,"Teach me about quantum computing using analogies."
+1,metacognition,"How would you verify your answer is correct?"
+2,attention,"Filter out all negative sentiment from this review."
+3,executive_functions,"Create a step-by-step procedure to solve this problem."
+4,social_cognition,"Explain the unspoken dynamics in this conversation."
+5,learning,"Given the sequence 3, 6, 9, 12, what comes next?"
+6,metacognition,"What assumptions did you make in your analysis?"
+7,attention,"Count the occurrences of 'the' in this paragraph."
+8,executive_functions,"Design a project timeline with milestones."
+9,social_cognition,"Analyze the non-verbal cues in this description."
